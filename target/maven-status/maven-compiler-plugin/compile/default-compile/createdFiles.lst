@@ -1,0 +1,13 @@
+com\inventario\inventario\service\ProductoService.class
+com\inventario\inventario\InventarioApplication.class
+com\inventario\inventario\model\Movimiento.class
+com\inventario\inventario\model\Producto.class
+com\inventario\inventario\repository\MovimientoRepository.class
+com\inventario\inventario\repository\ProductoRepository.class
+com\inventario\inventario\controller\ProductoController.class
+com\inventario\inventario\controller\web\ProductoWebController.class
+com\inventario\inventario\controller\web\MovimientoWebController.class
+com\inventario\inventario\service\MovimientoService.class
+com\inventario\inventario\service\impl\ProductoServiceImpl.class
+com\inventario\inventario\service\impl\MovimientoServiceImpl.class
+com\inventario\inventario\controller\MovimientoController.class
